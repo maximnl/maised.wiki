@@ -1,6 +1,6 @@
 Welcome to the maised wiki!
 
-MAISED is a general consolidation software with business intelligence and dashboarding functionalities for ultimate view and control of MAIS configuration and your dashboarding data.
+MAISED is a general consolidation software with business intelligence and dashboarding functionalities for ultimate view and control of MAIS configuration and your consolidated data.
 
 MAISED is available to our clients in three packages:
 * MAIS shared, for clients with a shared account, where clients share a database while each client can view and edit only own data
