@@ -12,5 +12,12 @@ A data set below is downloaded. It has fields description above followed by the 
 
 <img width="1245" alt="image" src="https://user-images.githubusercontent.com/33482502/162951355-fbb11eaa-b378-4373-b354-5d8779b32c03.png">
   
+We unzip the file and go to MAISED menu source/files, to add a new file. 
+<img width="780" alt="image" src="https://user-images.githubusercontent.com/33482502/162951644-608466a9-4672-4f15-a4b8-6cdc28d0d7a9.png">
+
+We drag and drop the file into the file name field. Do not worry about the other fields , we will setup them in a second after clicking Add button. 
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/33482502/162951882-1f50eac7-7c53-4fce-8f88-b10bae4256bd.png">
+
+
 
  
