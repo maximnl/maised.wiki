@@ -42,7 +42,7 @@ Now we can go back to file tab and view the imported data, click on [Imported da
 
 <img width="1602" alt="image" src="https://user-images.githubusercontent.com/33482502/162975715-3f072598-9d6b-43bd-b6b3-0e2153665623.png">
 
-Notice that we see not all imported columns. Even if you scroll data page to the right, columns will stop at column S. You can go to the File page settings (via the button Settings) and drag more columns from left to right. After you have done it, scroll down to find butto [Apply]. 
+Notice that we see not all imported columns. Even if you scroll data page to the right, columns will stop at column S. You can go to the File page settings (via the button Settings) and drag more columns from left to right. After you have done it, scroll down to find [Apply] button. 
 
 <img width="1114" alt="image" src="https://user-images.githubusercontent.com/33482502/162994288-6380d1e4-28b3-4538-8c4f-c18e4365705e.png">
 
@@ -56,10 +56,12 @@ After setting up [Source identity] in the file tab, we rerun [Run import]. This 
 <img width="1895" alt="image" src="https://user-images.githubusercontent.com/33482502/162996260-c4afad9e-67d9-412f-8845-2be0dccf2a4e.png">
 
 A few practical remarks:
-* The date is still stored in column B in the original format, which is NOT date format but simple text. We do have Date field, which is true date database formatted. This was achieved by setting up proper date format in the [file] tab. In case you do have an excel formatted date column, there is a format called Excel. Excel stores dates as integers once you format a column as Date in Excel. (however you will not see it in Excel, as Excel does its best to show dates in a human readable form).
+* The date is still stored in column [B] in the original format, which is NOT date format but simple text. We do have Date column, which has true date data format. This was achieved by setting up proper date format [Ymd] in the [file] tab. In case you do have an excel formatted date column, there is a format called Excel. Excel stores dates as integers once you format a column as Date in Excel. (however you will not see it in Excel, as Excel does its best to show dates in a human readable form).
 
 * It is essential to keep the same order of columns if you change files. Activities are typically connected to column names (A, B, C etc). 
-In our example, minimum temperature ([TN] source field) is stored in column [M]. In an upcoming import of an activity, this column will be used in the [source fields] expression, eg [M] 
+In our example, minimum temperature ([TN] source field) is stored in column [M]. In an upcoming import of an activity, this column will be used in the [source fields] expression, eg [M]. It can be handy to make a screenshot of the file preview (as above) to quickly access fields mapping to columns.  
+<img width="1429" alt="image" src="https://user-images.githubusercontent.com/33482502/162973750-887c0b7d-93b4-48d5-9bc8-711a958c67f5.png">
+
 
 * Notice that in this example we have one record per day, which means we have aggregation required (activity data is stored per day). Imagine we would have more than one station in one file. In this case we would have two options:
 - extend the import where condition with a station code , for instance, [A]=260. (given that the station code is kept in the column A)
