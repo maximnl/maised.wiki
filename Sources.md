@@ -16,10 +16,10 @@ For this example we download data for de Bilt weather station. Please open it an
 Open file in Excel to prepare the data. We remove the column descriptions such that the fields row is the first row. 
 The data has 40K rows. This cannot be imported yet, so we remove old years of data and the first row is 2020 jan 01. Save a new file with extension xlsx.  
 
-Here is a link to the resulting excel file
-[excel file](https://github.com/maximnl/maised/blob/main/wiki/assets/etmgeg_260.xlsx)
+Here is a link to the resulting excel file [excel file](https://github.com/maximnl/maised/blob/main/wiki/assets/etmgeg_260.xlsx)
 
 Now We are ready go to MAISED menu source/files, to create a new file registration and upload data we just prepared and saved in Excel. 
+
 <img width="780" alt="image" src="https://user-images.githubusercontent.com/33482502/162951644-608466a9-4672-4f15-a4b8-6cdc28d0d7a9.png">
 
 We drag and drop the file into the file name field. Do not worry about the other fields , we will setup them in a second after clicking Add button. 
@@ -69,6 +69,8 @@ In our example, minimum temperature ([TN] source field) is stored in column [M].
 * Notice that in this example we have one record per day, which means we have aggregation required (activity data is stored per day). Imagine we would have more than one station in one file. In this case we would have two options:
 - extend the import where condition with a station code , for instance, [A]=260. (given that the station code is kept in the column A)
 - aggregate values, the source field would be [avg(M)]. 
+
+
 
 
 
