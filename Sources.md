@@ -71,7 +71,7 @@ In our example, minimum temperature ([TN] source field) is stored in column [M].
 - aggregate values, the source field would be [avg(M)]. 
 
 
-# File formates
+# File formats
 Currently, MAISED supports the following File Types for Reading:
 
 Xls
@@ -97,20 +97,12 @@ Comma Separated Value (CSV) file format is a common structuring strategy for tex
 
 "CSV" is not a single, well-defined format (although see RFC 4180 for one definition that is commonly used). Rather, in practice the term "CSV" refers to any file that:
 
-is plain text using a character set such as ASCII, Unicode, EBCDIC, or Shift JIS,
-consists of records (typically one record per line),
-with the records divided into fields separated by delimiters (typically a single reserved character such as comma, semicolon, or tab,
-where every record has the same sequence of fields.
+* is plain text using a character set such as ASCII, Unicode, EBCDIC, or Shift JIS,
+* consists of records (typically one record per line),
+* with the records divided into fields separated by delimiters (typically a single reserved character such as comma, semicolon, or tab,
+* where every record has the same sequence of fields.
+
 Within these general constraints, many variations are in use. Therefore "CSV" files are not entirely portable. Nevertheless, the variations are fairly small, and many implementations allow users to glance at the file (which is feasible because it is plain text), and then specify the delimiter character(s), quoting rules, etc.
 
-Warning: Microsoft Excel™ will open .csv files, but depending on the system's regional settings, it may expect a semicolon as a separator instead of a comma, since in some languages the comma is used as the decimal separator. Also, many regional versions of Excel will not be able to deal with Unicode characters in a CSV file.
-
 Html
-HyperText Markup Language (HTML) is the main markup language for creating web pages and other information that can be displayed in a web browser. Files typically have an extension of .html or .htm. HTML markup provides a means to create structured documents by denoting structural semantics for text such as headings, paragraphs, lists, links, quotes and other items. Since 1996, the HTML specifications have been maintained, with input from commercial software vendors, by the World Wide Web Consortium (W3C). However, in 2000, HTML also became an international standard (ISO/IEC 15445:2000). HTML 4.01 was published in late 1999, with further errata published through 2001. In 2004 development began on HTML5 in the Web Hypertext Application Technology Working Group (WHATWG), which became a joint deliverable with the W3C in 2008.
-
-
-
-
-
-
- 
+HyperText Markup Language (HTML) is the main markup language for creating web pages and other information that can be displayed in a web browser. Files typically have an extension of .html or .htm. HTML markup provides a means to create structured documents by denoting structural semantics for text such as headings, paragraphs, lists, links, quotes and other items. Since 1996, the HTML specifications have been maintained, with input from commercial software vendors, by the World Wide Web Consortium (W3C). However, in 2000, HTML also became an international standard (ISO/IEC 15445:2000). HTML 4.01 was published in late 1999, with further errata published through 2001. In 2004 development began on HTML5 in the Web Hypertext Application Technology Working Group (WHATWG), which became a joint deliverable with the W3C in 2008. 
