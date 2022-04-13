@@ -16,6 +16,9 @@ For this example we download data for de Bilt weather station. Please open it an
 Open file in Excel to prepare the data. We remove the column descriptions such that the fields row is the first row. 
 The data has 40K rows. This cannot be imported yet, so we remove old years of data and the first row is 2020 jan 01. Save a new file with extension xlsx.  
 
+Here is a link to the resulting excel file
+[excel file](https://github.com/maximnl/maised/blob/main/wiki/assets/etmgeg_260.xlsx)
+
 Now We are ready go to MAISED menu source/files, to create a new file registration and upload data we just prepared and saved in Excel. 
 <img width="780" alt="image" src="https://user-images.githubusercontent.com/33482502/162951644-608466a9-4672-4f15-a4b8-6cdc28d0d7a9.png">
 
