@@ -1,9 +1,9 @@
 # Files
 
-Menu Sources/Files allows to import raw data (csv, excel and many other formats of data). 
+Menu Sources/Files allows to import raw data (csv, excel and few other common data formats). 
 Data is imported into a generic tables with column names similar to Excel ,A , B, C etc. The source name of the file is stored in the Source column. The imported data can be connected to specific #activity or #activities.
 
-Example: Import temperature data KNMI (dutch weather site)
+# File example: Import temperature data KNMI (dutch weather site)
 
 1. download a proper KNMI dataset. 
 <img width="662" alt="image" src="https://user-images.githubusercontent.com/33482502/162950965-f8031611-d32d-4c4a-bcde-db84c6c93d94.png">
