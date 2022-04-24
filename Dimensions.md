@@ -9,5 +9,5 @@ Activity set  - activities are organized in collections of similar activities
 Template - numeric fields description 
 Sort order - processing order or order on charts
 
-DIMENSIONS
-Generic dimensions can be used to search/slice and group activities
+Activity metafields
+Generic fields can be used to search framework but also slice and group activities data in the dashboards. These fields are just text fields which can be consistently used across the organization. Meta fields  
