@@ -4,6 +4,9 @@ Menu Sources/Files allows importing of raw files (csv, excel and few other commo
 Raw data is imported into a dedicated framework table [A_SOURCE_FILE]. This table has generic column names similar to Excel - A , B, C etc. Source fields will be automatically mapped in the corresponding columns in the layout order (the first field is imported into the column A). the file name is stored in the [Source] column. The last one can be made different from the [File Name] as files may vary overtime, the 
 new uploaded version can have slightly different names. Therefore field [Source] can be filled in as a fixed shorter version of the file name to be used in filtering when we will be connecting #activity or #activities daily data to files.
 
+<img width="706" alt="image" src="https://user-images.githubusercontent.com/33482502/164969801-e4350ca5-8745-49d4-b2da-b28b7850dd7e.png">
+
+
 # File example: Import temperature data KNMI (dutch weather site)
 
 1. download a proper KNMI dataset. 
