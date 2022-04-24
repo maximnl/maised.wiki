@@ -10,4 +10,8 @@ Template - numeric fields description
 Sort order - processing order or order on charts
 
 Activity metafields
-Generic fields can be used to search framework but also slice and group activities data in the dashboards. These fields are just text fields which can be consistently used across the organization. Meta fields  
+Generic fields can be used to search framework but also to enable slicing and grouping activities in the dashboards. These fields are free text fields which benefit from a consistent naming within the organization.
+
+
+
+ 
