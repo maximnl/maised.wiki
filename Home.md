@@ -1,8 +1,24 @@
 Welcome to MAISED wiki!
 
-We observe that all data contained in all corporate reports is just a very tiny portion of corporate data warehouse data. On the other hand, reporting requires private analytical/aggregation software, custom calculations, filtering and even manual copy paste/file management steps. The efforts of business users to collect, modify, aggregate and visualize the data become locked within the reports. Many companies are concerned with fast growing amounts of data, third party software/data, operational system/data changes, changing business requirements. All together complexity and interdependencies form performance and ICT staff challenges/risks, which are hard to bridge without innovative agile approaches. 
+Operational performance, capacity planning and work force management (WFM) for many companies depend on operational data, knowledge of this data, ability to feed reporting solutions / planning solutions with quality data, innovate , apply analytical practices, quickly adapt to business process changes. Companies are concerned with fast growing amounts of data, third party software/data, operational system/data changes, changing business requirements, seasonally changing demand for their products or services. Data complexity, quantity and data interdependencies slow down development. Data processing cycle requires highly skilled ICT staff, limiting business participation. This forms performance and ICT staff challenges/risks, which are hard to bridge without innovative agile approaches to data management and better balanced ICT/business participation. 
+
+As a member of a planning and reporting team you may have noticed that data contained in all corporate reports is just a tiny portion of corporate data warehouse data. On the other hand, reporting is far from just plug and playing data. Corporate reports require private analytical/aggregation software, custom calculations, filtering, adjustments and even manual copy paste/file management steps. Nevertheless, efforts of business users to collect, modify, aggregate and visualize data often becomes locked within the reports. Reporting software often features proprietary syntax/data technology mixin data and representation together. By locking critical business knowledge,  businesses limit own abilities to:
+* switch reporting solutions, 
+* benefit from cloud technologies, 
+* apply analytics,
+* store and reuse reporting data, 
+* mitigate risks of staff departure or backup
+
   
-MAISED is a WEB/Mobile app build on top of MAIS framework. MAIS is a time series consolidation SQL software which drastically simplifies data structure and there of data management for operational planning and reporting teams. A simple rigid data structure of time series enables MAIS features an innovative approach to manage reporting data using time series and access this data directly from any other solution, report, Excel or PowerBI. This adds a second layer data solution on top of data warehouse/ODS for ease of direct access, time series analytics/forecasting and cloud ready application.  
+MAISED is a WEB/Mobile app build on top of MAIS framework. MAIS is a data consolidation SQL framework which proposes to treat the most critical reporting data as a lightweight data wallet, which organizes data in a rigid structure of time series. Time series approach drastically simplifies data quantity and data complexity. Time series is a common approach within forecasting field. Our innovation here is to extend time series application to any critical management report or information which is periodically needed and which satisfy one or more of the below criteria: 
+
+* data is used in the planning cycle and requires forecast, YTM or parallel period calculations
+* data is involved in official reports such that additional legacy like requirement apply (freezing data, storing long history of data etc)
+* data comes from ICT unmanaged sources such as Excel files or data obtained from third party software via reporting functionalities 
+
+. This enables to build generic data interfaces, algorithms and GUI, suitable for the business needs. Reporting teams get a large autonomy to handle routing business changes, centralize expressions syntax, logic and any custom business data within MAIS framework. ICT teams enable the business with technology to integrate any row data in a structure manner and become less involved in the last mile home phenomena - handling business definitions which are routinely changing. 
+
+MAIS data wallet is a SQL Server database which can be accessed directly with any reporting solution such as Excel or PowerBI.  
 
 MAISED is available to our clients in three packages:
 * MAIS shared, for clients with a shared account, where clients share a database while each client can view and edit only own data
