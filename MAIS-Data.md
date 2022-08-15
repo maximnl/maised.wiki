@@ -1,7 +1,7 @@
 MAIS is a data processing engine that converts any time related data/transactions from a SQL table/view into a time series format of MAIS. This requires understanding of how import logica, MAIS data and how parameters are merged. If you already are familiar with these basic concept, you can jump to the procedure parameters description.
 
-
-# Activity 
+## Dimensions
+### Activity 
 Activity is a dimension that gives a business name (reporting name) to one or more time series. 
 
 Activity dimension describes time series with extra attributes. Attributes have generic meaning such that business users can agree what is the exact meaning and values of the attributes. Activity attributes can be used to find activities, slice/dice time series data etc. Activities can be compared with accounts. 
