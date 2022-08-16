@@ -3,7 +3,7 @@ Welcome to MAISED wiki, an innovative approach to organize your reporting data!
 ## Foreward 
 
 When it comes to managing data for your reports, the situation became really dogmatic: you develop a data warehouse and you build reports based on it. All problems, frustrations are never assigned to this dogma but to the people around, creating barriers to communication.  Breaking this dogma requires a lot of efforts and courage for stepping back to basics in order to doubt and reconsider why, what and how we are doing things. We could jump to the technical details right away, but we like to spend everyone's time by giving an extensive introduction. Some will recognize the situation and some will not. Well, if you do , please tell the others, but if you do not, please tell us what is your situation. 
-After all, The proof of pudding is in the eating, and some will love and some will hate it. It is all for the better world, and better world will be more driven by data and less by ego or assumptions.
+After all, The proof of pudding is in the eating, and some will love and some will hate it. It is all for the better world, and better world will be more driven by communication around data and less by dogmatic assumptions.
 
 Maxim Ivashkov - developer and founder of MAIS.
 
