@@ -1,6 +1,6 @@
 Welcome to MAISED wiki, an innovative approach to organize your reporting data!
 
-The proof of pudding is in the eating.
+The proof of pudding is in the eating, and some will love and some will hate it.
 
 Operational businesses/departments such as contact centers, logistics decisions  or project divisions, - are demand driven. They aim to constantly match resources with the work demand by optimizing the schedules, planning the daily tasks, adjusting the work breakdown structure. A proper resource management strategy saves a significant portion of operational costs next to other benefits. A well balanced staff/work ratio contributes to a less stress environment, higher NPS scores, self marketing due to a better accessibility, planning precision and eventually a higher process quality. Capacity planning and workforce management (WFM) became data driven and highly dependent on both quality of operational data and ability of forecast to plan the future work demand. Data availability largy depends on planning and reporting teams which support the business. 
 
