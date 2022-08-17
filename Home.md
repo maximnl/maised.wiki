@@ -38,13 +38,15 @@ For some organisations it can be beneficial to have an extra reporting strategy 
 In fact, such an example of practical separation of reporting data from operational data is well known to the accountants. By consolidating financial transactions into a system of accounts, the operational data becomes well defined/named, compact, consistent. Would you consider to ask an accountant to compile a quarterly financial report not from a financial system but from a data warehouse directly? Well, good luck with that! If a proper operations management can save at least just as much money as proper financial management, can operations benefit from following, at least partially, the accounting principles and reporting standards? Are not we matching work/staff similar to debit/credit? For some, it can be an opening for powerful reporting strategy changes and for some it may not be applicable, but if all the above speaks to you and makes at least some sense, please prepare to dive into more technical details. 
 
 ## MAIS  
-MAIS is a practical implementation of the idea of a reporting data wallet. MAIS supports daily routing data tasks with less or no ICT involvement. MAIS suitable for the business while compiling the required data import queries from the configuration parameters under the scene. This makes it generic, suitable for a variety of interfaces and suitable for the report teams. Users that will work on changing the configuration parameters are required basic knowledge of SQL expressions only. MAIS features:
+MAIS is a practical implementation of the idea of a reporting data wallet. MAIS supports daily routing reporting tasks requiring less or no ICT involvement. It allows you to structure/search all your reporting configuration using [activities], [forecasts] and underlying time series. MAIS can take care of all data processing of data into time series format from other SQL tables/views or from any row/excel data. 
 
-A) a fixed structure based on just two time series tables for storing numeric data, 
-B) generic SQL stored procedures for various analytics, forecasting or converting of any source tables into the MAIS format,
-C) Two common dimensions for data management and slicing within the reports. 
+MAIS features:
 
-MAIS is 100% SQL. SQL is the most popular data language, but can be challenging for business users. 
+A) a fixed structure based on two time series tables for storing numeric data, 
+B) generic SQL stored procedures for data import, analytics, forecasting,
+C) two common dimensions for data management and slicing within the reports. 
+
+MAIS is 100% SQL. SQL is the most popular data language. SQL can be a challenging syntax for business users. MAIS requires basic knowledge of expressions syntax in order to configure data import parameters.   
 MAISED is a WEB/Mobile app build on top of MAIS framework interfacing with a particular MAIS installation of MAIS shared installation. 
 
 * data is used in the planning cycle and requires forecast, YTM or parallel period calculations
