@@ -3,7 +3,7 @@ Welcome to MAISED wiki, a time series wallet to manage your reporting data!
 ## Abstract
 A pure time series version of data warehouse/transactional data would allow agile, compact and robust reporting infrastructures without going through a data warehouse for every report. Data warehouses provide a powerful solution but the main benefits are lost if additional data is required or data definitions do not match the business definitions.
 
-We propose a solution to single version of truth problem using time series data model and SQL logic to process data from a variety of sources and row files.
+We propose a solution to single version of truth problem using time series data model and SQL based engine to process data from a variety of sources and row files.
 
 Time series sharing the same rigid data model can be combined in one chart/dashboard or shared across internal and external reporting infrastructures. Data for each time serie can be processed in absolute independent manner, enabling scalable data integration and high performance. Data processing is realized by generic parameters enabling business users to manage data processing in many daily scenarios, releasing ICT staff from small routine changes. Independent time series enable high degree of reporting richness, agileness, legacy, consistency, robustness, authorisation and performance. 
 
