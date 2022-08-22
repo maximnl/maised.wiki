@@ -1,2 +1,3 @@
-Welcome to MAISED wiki, a GUI APP for MAIS, - time series wallet to manage your reporting data while having fun!
+Welcome to MAISED wiki, we got a site for WIKI
+[WIKI](https://maximnl.github.io/maised/)
  
